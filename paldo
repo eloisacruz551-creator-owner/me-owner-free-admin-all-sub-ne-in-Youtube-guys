@@ -1,0 +1,256 @@
+@𝓮𝓿𝓮𝓵𝔂𝓷 💫:137852486416770@BHGroupOwner@Shadow√:Mine
+Username:Shadowofficial123
+Password:Shadow@BHGroupOwner@𝓮𝓿𝓮𝓵𝔂𝓷 💫:137852486416770@Shadow√:Mine
+Username:Shadowofficial123
+Password:ShadowqowyR4M0NR4Mcheck out the newest items in the catalog, and get a jumpstart on exploring and building on our ImaginationR4M0NR4MqowyR4M0NR4Mqowyqowy@Ur_evadeboy67🎉:110283145752514@Gap_editor:81232413355490@ищу кто трейд Knife Vs Duels:Jandel ✓@Eli_rivals:82526674482895@DevNamedJovian[J0VIAN]:@DevNamedJovian[J0VIAN]:paste this code into starterplayerscripts: local TextChatService = game:GetService("TextChatService")
+local Prefix = "[Server]: "
+local Messages = {
+"👍Make sure to like and favourite the game!",
+"😁Don't forget to join our group!",
+"📅New updates every month!"
+}
+while true do
+wait(math.random(1, 20)) -- wait time
+TextChatService.TextChannels.RBXGeneral:DisplaySystemMessage(Prefix..Messages[math.random(1, #Messages)])
+end@pawcreation6:grabbed false
+currentPlayer = ""
+part = script.Parent.Parent
+script.Parent.Triggered:Connect(function(player)
+-- PICK UP --
+if grabbed == false then
+currentPlayer = player.Name
+local head = player.Character.HumanoidRootPart
+local x = head.CFrame.X
+local y = head.CFrame.Y -0 --Adjust the height to your liking, the "-" letter is needed.
+local z = head.CFrame.Z
+part.CFrame = CFrame.new(x,y,z)
+part.CFrame = part.CFrame + head.CFrame.LookVector * 2.8 --Adjust how Close/Far the object is away from you
+part.Massless = true --Is set to true so the object doesn't have weight
+part.CanCollide = false --Set to false so the object doesn't collide with Other object
+grip = Instance.new("WeldConstraint")
+grip.Part0 = head
+grip.Part1 = part
+grip.Parent = head
+script.Parent.ActionText = "Drop" --Change the Action text to your liking
+-- Set grabbed to true
+grabbed = true
+-- DROP --
+else
+if player.Name == currentPlayer then
+grip:Remove()
+currentPlayer = ""
+part.Massless = false
+part.CanCollide = true --Set to true so the object doesn't fall through the ground
+script.Parent.ActionText = "Grab" --Change the Action text to your liking
+grabbed = false
+end
+end
+end)=⍰🅥G@[🇵🇭]WaveyDev:local Players
+=game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+-- DJ model stored in ReplicatedStorage
+local DJModel = ReplicatedStorage:WaitForChild("DJ")
+-- Keep track of spawned DJ
+local currentDJ = nil
+-- Function to spawn DJ at its default position
+local function spawnDJ()
+-- If a DJ already exists, remove it first
+if currentDJ and currentDJ.Parent then
+currentDJ:Destroy()
+end
+local djClone = DJModel:Clone()
+-- Anchor all parts so it does not move
+for _, part in ipairs(djClone:GetDescendants()) do
+if part:IsA("BasePart") then
+part.Anchored = true
+end
+end
+-- Parent it to Workspace (keeps original position)
+djClone.Parent = workspace
+currentDJ = djClone
+-- Create sound
+local sound = Instance.new("Sound")
+sound.SoundId = "rbxassetid://106586241621814"
+sound.Volume = 10 -- 🔊 Max volume (100% loud)
+sound.Looped = true -- loops like DJ music
+sound.Parent = djClone:FindFirstChildWhichIsA("BasePart") or djClone
+sound:Play()
+end
+-- Function to remove DJ
+local function removeDJ()
+if currentDJ and currentDJ.Parent then
+currentDJ:Destroy()
+currentDJ = nil
+end
+end
+-- Listen for chat commands
+Players.PlayerAdded:Connect(function(player)
+player.Chatted:Connect(function(msg)
+msg = msg:lower()
+if player.Name ==prestongming then
+if msg == "!spawn dj" then
+spawnDJ()
+elseif msg ==@ВЕРНУТЬ СТАРЫЙ РОБЛОКС 2✓:98565019637793@unknown:99611792086641@★FCZCY★:857927023@•Cute rat•:local TextChatService = game:GetService("TextChatService")
+-- Owner and Admin Usernames
+local OwnerUsernames = {"Rapzrfdaop7krs", "Owner2"}
+local AdminUsernames = {"Admin1", "Admin2"}
+-- Tag Colors
+local OwnerColor1 = "rgb(255, 0, 0)"
+local OwnerColor2 = "rgb(0, 255, 0)"
+local AdminColor1 = "rgb(0, 0, 255)"
+local AdminColor2 = "rgb(255, 165, 0)"
+TextChatService.OnIncomingMessage = function(Message)
+local Player = game.Players:GetPlayerByUserId(Message.TextSource.UserId)
+if Player then
+-- Owner Tags
+if table.find(OwnerUsernames, Player.Name) then
+if Player.Name == OwnerUsernames[1] then
+local OwnerTag = "[👑Owner1🛠️] "
+local OwnerColoredTag = "" .. OwnerTag .. ""
+Message.PrefixText = OwnerColoredTag .. Message.PrefixText
+elseif Player.Name == OwnerUsernames[2] then
+local OwnerTag = "[👑Owner2🛠️] "
+local OwnerColoredTag = "" .. OwnerTag .. ""
+Message.PrefixText = OwnerColoredTag .. Message.PrefixText
+end
+-- Admin Tags
+elseif table.find(AdminUsernames, Player.Name) then
+if Player.Name == AdminUsernames[1] then
+local AdminTag = "[😎Admin1🔥] "
+local AdminColoredTag = "" .. AdminTag .. ""
+Message.PrefixText = AdminColoredTag .. Message.PrefixText
+elseif Player.Name == AdminUsernames[2] then
+local AdminTag = "[😎Admin2🔥] "
+local AdminColoredTag = "" .. AdminTag .. ""
+Message.PrefixText = AdminColoredTag .. Message.PrefixText
+end
+end
+end
+end
+-- Leave a Like And Sub Please😎🗣️🔥
+-- I Will Tell You Step by Step👏🔥
+-- On Where To Do Put Script, Anything🗣️🔥😎😹
+-- Scripted By DonateKingPYT😎🔥
+-- Like And Subscribe Else Your Not Sigma😎🔥😡@peretty_raa🍄:13417422164@RAN_STUDIO_LITE:857927023@Miyuki🌷:@HeartFirst:172732271@Zeezee:77751104746764@右||•DREAMING•||:local tsunami = script.Parent
+local startPosition = tsunami.Position
+local speed = 2 -- tsunami speed
+local runTime = 30 -- how long it moves
+while true do
+-- Reset position
+tsunami.Position = startPosition
+-- Move forward
+for i = 1, runTime do
+tsunami.Position += Vector3.new(0, 0, speed)
+wait(0.1)
+end
+wait(5) -- wait before next tsunami
+end@devalt_acc:tsunami = script.Parent
+tsunami.Touched:Connect(function(hit)
+local character = hit.Parent
+local humanoid = character:FindFirstChild("Humanoid")
+if humanoid then
+humanoid.Health = 0
+end
+end)@BIMZZ STORE | MIDDELMAN:83742787710430ayaw123185@يائير:-- Place this script in ServerScriptService
+game.Players.PlayerAdded:Connect(function(player)
+if player.Name == "usn klian di sini yaa" then
+local function createBillboard()
+if player.Character and player.Character:FindFirstChild("Head") then
+local billboardGui = Instance.new("BillboardGui")
+billboardGui.Name = "OWNER👑"
+billboardGui.Adornee = player.Character:WaitForChild("Head")
+billboardGui.Size = UDim2.new(0, 100, 0, 50)
+billboardGui.StudsOffset = Vector3.new(0, 3, 0)
+local textLabel = Instance.new("TextLabel")
+textLabel.Text = "OWNER👑"
+textLabel.Size = UDim2.new(1, 0, 1, 0)
+textLabel.BackgroundTransparency = 1
+textLabel.TextColor3 = Color3.fromRGB(255, 255, 0)
+textLabel.TextSize = 16
+textLabel.TextStrokeTransparency = 0.20
+textLabel.Parent = billboardGui
+billboardGui.Parent = player.Character
+end
+end
+player.CharacterAdded:Connect(function()
+createBillboard()
+end)
+createBillboard()
+end
+end)---------------------------------------------------------------------
+-- 🎧 DJ Party Spawn Admin Script 🎧
+-- HOW TO CUSTOMIZE:
+-- 1. Replace "OwnerUsername" with YOUR Roblox username.
+-- 2. Replace the 4 admin usernames in ADMIN_USERS.
+-- 3. The DJ Party model must be stored in ReplicatedStorage as "DJ Party".
+-- 4. The music will automatically play when the DJ spawns.
+---------------------------------------------------------------------
+local OWNER_NAME = "kyle_111615" -- 👈 Replace with your username
+local ADMIN_USERS = { "ayaw123185", "Admin2", "Admin3", "Admin4" } -- 👈 Replace with admin usernames
+---------------------------------------------------------------------
+-- DO NOT EDIT BELOW UNLESS YOU KNOW WHAT YOU'RE DOING
+---------------------------------------------------------------------
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+-- DJ Party model stored in ReplicatedStorage
+local DJModel = ReplicatedStorage:WaitForChild("DJ Party")
+-- Keep track of spawned DJ
+local currentDJ = nil
+-- Function to check if player is authorized
+local function isAuthorized(player)
+    if player.Name == OWNER_NAME then
+        return true
+    end
+    for _, name in ipairs(ADMIN_USERS) do
+        if player.Name == name then
+            return true
+        end
+    end
+    return false
+end
+-- Function to spawn DJ
+local function spawnDJ()
+    -- Remove existing DJ if any
+    if currentDJ and currentDJ.Parent then
+        currentDJ:Destroy()
+    end
+    local djClone = DJModel:Clone()
+    -- Anchor all parts so it does not move
+    for _, part in ipairs(djClone:GetDescendants()) do
+        if part:IsA("BasePart") then
+            part.Anchored = true
+        end
+    end
+    -- Parent to Workspace
+    djClone.Parent = workspace
+    currentDJ = djClone
+    -- Create music
+    local sound = Instance.new("Sound")
+    sound.Name = "Music"
+    sound.SoundId = "rbxassetid://106586241621814" -- Change to your own music ID if needed
+    sound.Volume = 10 -- Max volume
+    sound.Looped = true
+    sound.Parent = djClone:FindFirstChildWhichIsA("BasePart") or djClone
+    sound:Play()
+end
+-- Function to remove DJ
+local function removeDJ()
+    if currentDJ and currentDJ.Parent then
+        currentDJ:Destroy()
+        currentDJ = nil
+    end
+end
+-- Listen for chat commands
+Players.PlayerAdded:Connect(function(player)
+    player.Chatted:Connect(function(msg)
+        msg = msg:lower()
+        if isAuthorized(player) then
+            if msg == "!spawn dj" then
+                spawnDJ()
+            elseif msg == "!byedj" then
+                removeDJ()
+            end
+        end
+    end)
+end)
+
